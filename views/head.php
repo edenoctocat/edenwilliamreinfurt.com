@@ -70,10 +70,10 @@ if( isset($item) && $item['id'] !== 0 && count($oo->media($item['id'])) > 0 )
 	<body><?
 	    if(!$uu->id) {
     	    ?><header id="menu" class="hidden homepage"><?
-	    }
+		}
 	    else if($show_menu) {
     	    ?><header id="menu" class="visible"><?
-	    }
+		}
 	    else {
     	    ?><header id="menu" class="hidden"><?
 	    }

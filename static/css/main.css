@@ -18,7 +18,7 @@ body {
 	line-height: 22px;	
 	-webkit-font-smoothing: subpixel-antialiased;
 	-webkit-text-size-adjust: 100%;
-	background-color: #9fa7ab;
+	background-color: #6899c7;
 }
 
 p {
@@ -87,7 +87,7 @@ blockquote {
 	position: fixed;
 	right: 0px;
 	width: 100%;
-    padding: 10px;
+	padding: 10px;
 }
 
 #badge {
@@ -121,7 +121,7 @@ blockquote {
 #columns .img-box {
 	position: relative;
 	overflow: hidden;
-	background: #ff0000;
+	// background: #ff0000;
 	height: 400px;
 	width: 400px;
 }
@@ -129,13 +129,14 @@ blockquote {
 #columns .img-box img {
 	padding: 1em;
 	position: absolute;
-	top: 50%;
-	left: 50%;
-	transform: translate(-50%, -50%);
-	min-width: 100%;
-	min-height: 100%;
+	// top: 50%;
+	// left: 50%;
+	// transform: translate(-50%, -50%);
+	// min-width: 100%;
+	// min-height: 100%;
+	max-width: 100%;
 	height: auto;
-	width: auto;
+	// width: auto;
 }
 
 #one-column {
@@ -240,8 +241,8 @@ blockquote {
 .small {
     /* vw = viewport width % */
     /* height based on width */
-	width: 33vw;
-	height: 33vw;
+	width: 28vw;
+	height: 28vw;
 }
 
 .half {
